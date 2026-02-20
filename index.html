@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study Countdown</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <!-- Countdown Section -->
+        <section class="card countdown-section">
+            <h1 id="daysLeft">-- DAYS LEFT</h1>
+            <p id="liveClock">00:00:00</p>
+            <p class="subtitle">Counting down to 1 April 2026</p>
+        </section>
+
+        <!-- Study Timer Section -->
+        <section class="card timer-section">
+            <h2>Study Timer</h2>
+
+            <div class="inputs">
+                <input type="number" id="inputHours" placeholder="Hours" min="0">
+                <input type="number" id="inputMinutes" placeholder="Minutes" min="0" max="59">
+            </div>
+
+            <div class="timer-display" id="timerDisplay">
+                00:00:00
+            </div>
+
+            <div class="buttons">
+    <button type="button" id="startBtn">Start</button>
+    <button type="button" id="pauseBtn">Pause</button>
+    <button type="button" id="resetBtn">Reset</button>
+    <button type="button" id="fullscreenBtn">Fullscreen</button>
+    <button type="button" id="endSessionBtn">End Session</button>
+</div>
+        </section>
+
+        <!-- Notes Section -->
+        <section class="card notes-section">
+            <h2>Study Log</h2>
+            <div id="notesContainer"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+    <!-- Neon Study Popup -->
+<div id="studyPopup" class="popup-overlay">
+    <div class="popup-box">
+        <h2>✨ Session Complete ✨</h2>
+        <p id="popupTime">You studied: 00h 00m</p>
+        <button type="button" id="closePopupBtn">Close</button>
+    </div>
+</div>
+</body>
+</html>
